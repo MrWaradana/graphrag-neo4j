@@ -1,0 +1,364 @@
+query,retrieved_content_preview,rag_answer,question,answer,contexts,ground_truth,faithfulness,answer_relevancy,answer_correctness,context_precision,context_recall
+Cari informasi tentang restoran KOFIND.,"{'content': 'KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'}
+---
+{'content': ""RINDA'S beralamat di Jl...","KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia di KOFIND antara lain: Biji Kopi, Bubuk Kopi Kofind, dan Kopi Susu Kofind.",Cari informasi tentang restoran KOFIND.,"KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia di KOFIND antara lain: Biji Kopi, Bubuk Kopi Kofind, dan Kopi Susu Kofind.","['KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'
+ '{\'content\': ""RINDA\'S beralamat di Jl...']","KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia di KOFIND antara lain: Biji Kopi, Bubuk Kopi Kofind, dan Kopi Susu Kofind.",1.0,0.8740901025426259,0.9999996636059152,0.9999999999,1.0
+Restoran apa saja yang menjual menu sate?,"{'content': 'Dapur Rindu beralamat di X/17 A, Jl. S. Supriadi, Sukun, Kec. Sukun, Kota Malang, Jawa Timur, Indonesia. Menu yang tersedia antara lain: Bali Telur, Urap-Urap, Sayur bening bayam, Capjay sayur, Sayur Sop, Sayur sambel goreng kentang, Bak...","Berdasarkan konteks yang diberikan, tidak ada restoran yang secara spesifik menjual menu sate.",Restoran apa saja yang menjual menu sate?,"Berdasarkan konteks yang diberikan, tidak ada restoran yang secara spesifik menjual menu sate.","[""{'content': 'Dapur Rindu beralamat di X/17 A, Jl. S. Supriadi, Sukun, Kec. Sukun, Kota Malang, Jawa Timur, Indonesia. Menu yang tersedia antara lain: Bali Telur, Urap-Urap, Sayur bening bayam, Capjay sayur, Sayur Sop, Sayur sambel goreng kentang, Bak...""]","Berdasarkan konteks yang diberikan, tidak ada restoran yang secara spesifik menjual menu sate.",1.0,0.928100396843582,1.0,0.0,1.0
+Apakah Mie Ayam Pak Budi memiliki sertifikat halal?,"{'content': 'Penyetan Pak Pik beralamat di PQ56+7F6, Baratajaya, Gubeng, Surabaya, East Java 60284, Indonesia. Menu yang tersedia antara lain: Penyetan Mujahir, Penyetan Telur, Penyetan Tempe Tahu'}
+---
+{'content': 'Mie Bakar Gabut 99 beralamat di 5M...","Saya tidak memiliki informasi mengenai Mie Ayam Pak Budi dan apakah mereka memiliki sertifikat halal berdasarkan konteks yang tersedia. Untuk informasi lebih lanjut, Anda mungkin dapat menghubungi langsung atau mengunjungi tempat tersebut untuk menanyakan hal tersebut.",Apakah Mie Ayam Pak Budi memiliki sertifikat halal?,"Saya tidak memiliki informasi mengenai Mie Ayam Pak Budi dan apakah mereka memiliki sertifikat halal berdasarkan konteks yang tersedia. Untuk informasi lebih lanjut, Anda mungkin dapat menghubungi langsung atau mengunjungi tempat tersebut untuk menanyakan hal tersebut.","['Penyetan Pak Pik beralamat di PQ56+7F6, Baratajaya, Gubeng, Surabaya, East Java 60284, Indonesia. Menu yang tersedia antara lain: Penyetan Mujahir, Penyetan Telur, Penyetan Tempe Tahu'
+ ""{'content': 'Mie Bakar Gabut 99 beralamat di 5M...""]","Saya tidak memiliki informasi mengenai Mie Ayam Pak Budi dan apakah mereka memiliki sertifikat halal berdasarkan konteks yang tersedia. Untuk informasi lebih lanjut, Anda mungkin dapat menghubungi langsung atau mengunjungi tempat tersebut untuk menanyakan hal tersebut.",1.0,0.0,1.0,0.9999999999,1.0
+Tampilkan semua menu yang tersedia di restoran Mie Pedas Bu Rini.,"{'content': 'TASTY RISOL beralamat di Jl. Kedung Baruk Jl. Kedung Baruk Gg. VII No.18, Kedung Baruk, Kec. Rungkut, Surabaya, Jawa Timur 60297, Indonesia. Menu yang tersedia antara lain: Risol Mayo, Piscok Lumer'}
+---
+{'content': 'Dapur Rindu beralama...","Maaf, saya tidak memiliki informasi tentang menu yang tersedia di restoran Mie Pedas Bu Rini berdasarkan konteks yang diberikan.",Tampilkan semua menu yang tersedia di restoran Mie Pedas Bu Rini.,"Maaf, saya tidak memiliki informasi tentang menu yang tersedia di restoran Mie Pedas Bu Rini berdasarkan konteks yang diberikan.","['TASTY RISOL beralamat di Jl. Kedung Baruk Jl. Kedung Baruk Gg. VII No.18, Kedung Baruk, Kec. Rungkut, Surabaya, Jawa Timur 60297, Indonesia. Menu yang tersedia antara lain: Risol Mayo, Piscok Lumer'
+ ""{'content': 'Dapur Rindu beralama...""]","Maaf, saya tidak memiliki informasi tentang menu yang tersedia di restoran Mie Pedas Bu Rini berdasarkan konteks yang diberikan.",,0.0,1.0,0.99999999995,1.0
+Di mana alamat lengkap restoran KOFIND?,"{'content': 'KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'}
+---
+{'content': ""RINDA'S beralamat di Jl...","Restoran KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia.",Di mana alamat lengkap restoran KOFIND?,"Restoran KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia.","['KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'
+ '{\'content\': ""RINDA\'S beralamat di Jl...']","Restoran KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia.",1.0,0.9378052373416925,0.9999996510925542,0.99999999995,1.0
+Rekomendasikan restoran di Surabaya Timur yang punya menu nasi goreng.,"{'content': 'Nasi Goreng Jakarta Mas Barep beralamat di XM74+633, Jl. Raya Tlogowaru, Tlogowaru, Kec. Kedungkandang, Kota Malang, Jawa Timur 65133, Indonesia. Menu yang tersedia antara lain: Nasi Goreng Jakarta'}
+---
+{'content': 'Depot Murah Meriah b...","Rekomendasi restoran di Surabaya Timur yang punya menu nasi goreng adalah Depot Murah Meriah, yang beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya, Jawa Timur 60172, Indonesia. Menu yang tersedia antara lain: Nasi Goreng Udang, Nasi Goreng Kepiting, dan Nasi Goreng Ikan Asin.",Rekomendasikan restoran di Surabaya Timur yang punya menu nasi goreng.,"Rekomendasi restoran di Surabaya Timur yang punya menu nasi goreng adalah Depot Murah Meriah, yang beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya, Jawa Timur 60172, Indonesia. Menu yang tersedia antara lain: Nasi Goreng Udang, Nasi Goreng Kepiting, dan Nasi Goreng Ikan Asin.","['Nasi Goreng Jakarta Mas Barep beralamat di XM74+633, Jl. Raya Tlogowaru, Tlogowaru, Kec. Kedungkandang, Kota Malang, Jawa Timur 65133, Indonesia. Menu yang tersedia antara lain: Nasi Goreng Jakarta'
+ ""{'content': 'Depot Murah Meriah b...""]","Rekomendasi restoran di Surabaya Timur yang punya menu nasi goreng adalah Depot Murah Meriah, yang beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya, Jawa Timur 60172, Indonesia. Menu yang tersedia antara lain: Nasi Goreng Udang, Nasi Goreng Kepiting, dan Nasi Goreng Ikan Asin.",0.0,0.8543215604723353,1.0,0.49999999995,1.0
+Saya mau makan bakso di daerah Jambangan dengan budget di bawah Rp 30.000.,"{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...","Maaf, dalam konteks yang diberikan, tidak ada informasi mengenai tempat yang menjual bakso di daerah Jambangan. Namun, Anda dapat mencoba mencari rekomendasi lokal atau ulasan online untuk menemukan tempat bakso yang sesuai dengan budget Anda di daerah tersebut.",Saya mau makan bakso di daerah Jambangan dengan budget di bawah Rp 30.000.,"Maaf, dalam konteks yang diberikan, tidak ada informasi mengenai tempat yang menjual bakso di daerah Jambangan. Namun, Anda dapat mencoba mencari rekomendasi lokal atau ulasan online untuk menemukan tempat bakso yang sesuai dengan budget Anda di daerah tersebut.","[""{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...""]","Maaf, dalam konteks yang diberikan, tidak ada informasi mengenai tempat yang menjual bakso di daerah Jambangan. Namun, Anda dapat mencoba mencari rekomendasi lokal atau ulasan online untuk menemukan tempat bakso yang sesuai dengan budget Anda di daerah tersebut.",1.0,0.0,0.999999560632104,0.0,1.0
+Temukan tempat makan dengan rating di atas 4.5 yang menyediakan layanan dine-in.,"{'content': 'CAFE IMUT beralamat di Gg. 4 Pasar No.85, Klojen, Kec. Klojen, Kota Malang, Jawa Timur 65111, Indonesia. Menu yang tersedia antara lain: SEBLAK, ROTI BAKAR, BURGER MINI, SUSHI, SINOM, POP ICE, ES NUTRISARI , TELA TELA'}
+---
+{'content': ""...","Maaf, dari informasi yang diberikan, tidak ada referensi tentang rating atau layanan dine-in dari tempat makan yang disebutkan. Informasi ini perlu diperoleh dari ulasan pelanggan atau platform peringkat restoran. Jika Anda memerlukan informasi lebih lanjut, Anda dapat memeriksa ulasan di situs-situs seperti Google Maps atau aplikasi ulasan restoran lainnya.",Temukan tempat makan dengan rating di atas 4.5 yang menyediakan layanan dine-in.,"Maaf, dari informasi yang diberikan, tidak ada referensi tentang rating atau layanan dine-in dari tempat makan yang disebutkan. Informasi ini perlu diperoleh dari ulasan pelanggan atau platform peringkat restoran. Jika Anda memerlukan informasi lebih lanjut, Anda dapat memeriksa ulasan di situs-situs seperti Google Maps atau aplikasi ulasan restoran lainnya.","['CAFE IMUT beralamat di Gg. 4 Pasar No.85, Klojen, Kec. Klojen, Kota Malang, Jawa Timur 65111, Indonesia. Menu yang tersedia antara lain: SEBLAK, ROTI BAKAR, BURGER MINI, SUSHI, SINOM, POP ICE, ES NUTRISARI , TELA TELA'
+ '{\'content\': ""...']","Maaf, dari informasi yang diberikan, tidak ada referensi tentang rating atau layanan dine-in dari tempat makan yang disebutkan. Informasi ini perlu diperoleh dari ulasan pelanggan atau platform peringkat restoran. Jika Anda memerlukan informasi lebih lanjut, Anda dapat memeriksa ulasan di situs-situs seperti Google Maps atau aplikasi ulasan restoran lainnya.",1.0,0.0,1.0,0.9999999999,1.0
+Tunjukkan restoran seafood di Surabaya yang memiliki lebih dari 100 ulasan.,"{'content': 'Warung Bu Zali beralamat di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya, East Java 60131, Indonesia. Menu yang tersedia antara lain: Sayur Sop, Sayur Asem, Tumis Kangkung, Perkedel Kentang, Bali Telur Tahu Tempe, Brengkesan Pindang / Pa...","Maaf, berdasarkan konteks yang diberikan, informasi tentang jumlah ulasan untuk restoran seafood di Surabaya tidak tersedia. Namun, berikut adalah beberapa restoran yang menawarkan menu seafood di Surabaya:
+
+1. Warung Bu Zali: Menawarkan Brengkesan Pindang/Patin dan Udang Asam Manis. Beralamat di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya.
+
+2. Depot Murah Meriah: Menawarkan Nasi Goreng Udang, Nasi Goreng Kepiting, dan Kwetiau Udang. Beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya.
+
+Untuk informasi lebih lanjut mengenai jumlah ulasan, Anda mungkin perlu mencari ulasan secara daring melalui aplikasi ulasan restoran atau mesin pencari.",Tunjukkan restoran seafood di Surabaya yang memiliki lebih dari 100 ulasan.,"Maaf, berdasarkan konteks yang diberikan, informasi tentang jumlah ulasan untuk restoran seafood di Surabaya tidak tersedia. Namun, berikut adalah beberapa restoran yang menawarkan menu seafood di Surabaya:
+
+1. Warung Bu Zali: Menawarkan Brengkesan Pindang/Patin dan Udang Asam Manis. Beralamat di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya.
+
+2. Depot Murah Meriah: Menawarkan Nasi Goreng Udang, Nasi Goreng Kepiting, dan Kwetiau Udang. Beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya.
+
+Untuk informasi lebih lanjut mengenai jumlah ulasan, Anda mungkin perlu mencari ulasan secara daring melalui aplikasi ulasan restoran atau mesin pencari.","[""{'content': 'Warung Bu Zali beralamat di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya, East Java 60131, Indonesia. Menu yang tersedia antara lain: Sayur Sop, Sayur Asem, Tumis Kangkung, Perkedel Kentang, Bali Telur Tahu Tempe, Brengkesan Pindang / Pa...""]","Maaf, berdasarkan konteks yang diberikan, informasi tentang jumlah ulasan untuk restoran seafood di Surabaya tidak tersedia. Namun, berikut adalah beberapa restoran yang menawarkan menu seafood di Surabaya:
+
+1. Warung Bu Zali: Menawarkan Brengkesan Pindang/Patin dan Udang Asam Manis. Beralamat di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya.
+
+2. Depot Murah Meriah: Menawarkan Nasi Goreng Udang, Nasi Goreng Kepiting, dan Kwetiau Udang. Beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya.
+
+Untuk informasi lebih lanjut mengenai jumlah ulasan, Anda mungkin perlu mencari ulasan secara daring melalui aplikasi ulasan restoran atau mesin pencari.",,0.0,1.0,0.9999999999,1.0
+Cari menu kopi halal yang harganya kurang dari Rp 20.000.,"{'content': 'Kopi KAKAI beralamat di K Bazaar, Jl. Pandegiling No.222, Tegalsari, Kec. Tegalsari, Surabaya, Jawa Timur 60265, Indonesia. Menu yang tersedia antara lain: Cake Slice  Black Forest, Cake Slice Red Velvet, Brownis, Kopi Aren, Kopi Cappuci...","Berdasarkan konteks yang diberikan, Anda dapat menemukan berbagai pilihan menu kopi yang mungkin sesuai dengan anggaran Anda di beberapa tempat berikut:
+
+1. **Kopi KAKAI** di Surabaya:
+   - Kopi Aren
+   - Kopi Cappucino
+   - Kopi Hazelnut
+   - Kopi Mocha
+   - Kopi Raisin
+   - Kopitiam
+
+2. **KOFIND** di Surabaya:
+   - Biji Kopi
+   - Bubuk Kopi Kofind
+   - Kopi Susu Kofind
+
+Namun, informasi tentang harga kopi tidak diberikan dalam konteks ini, jadi disarankan untuk mengunjungi atau menghubungi tempat-tempat tersebut secara langsung untuk mengetahui apakah menu kopi mereka berharga kurang dari Rp 20.000. Pastikan juga untuk menanyakan tentang sertifikasi halal dari produk kopi mereka.",Cari menu kopi halal yang harganya kurang dari Rp 20.000.,"Berdasarkan konteks yang diberikan, Anda dapat menemukan berbagai pilihan menu kopi yang mungkin sesuai dengan anggaran Anda di beberapa tempat berikut:
+
+1. **Kopi KAKAI** di Surabaya:
+   - Kopi Aren
+   - Kopi Cappucino
+   - Kopi Hazelnut
+   - Kopi Mocha
+   - Kopi Raisin
+   - Kopitiam
+
+2. **KOFIND** di Surabaya:
+   - Biji Kopi
+   - Bubuk Kopi Kofind
+   - Kopi Susu Kofind
+
+Namun, informasi tentang harga kopi tidak diberikan dalam konteks ini, jadi disarankan untuk mengunjungi atau menghubungi tempat-tempat tersebut secara langsung untuk mengetahui apakah menu kopi mereka berharga kurang dari Rp 20.000. Pastikan juga untuk menanyakan tentang sertifikasi halal dari produk kopi mereka.","[""{'content': 'Kopi KAKAI beralamat di K Bazaar, Jl. Pandegiling No.222, Tegalsari, Kec. Tegalsari, Surabaya, Jawa Timur 60265, Indonesia. Menu yang tersedia antara lain: Cake Slice  Black Forest, Cake Slice Red Velvet, Brownis, Kopi Aren, Kopi Cappuci...""]","Berdasarkan konteks yang diberikan, Anda dapat menemukan berbagai pilihan menu kopi yang mungkin sesuai dengan anggaran Anda di beberapa tempat berikut:
+
+1. **Kopi KAKAI** di Surabaya:
+   - Kopi Aren
+   - Kopi Cappucino
+   - Kopi Hazelnut
+   - Kopi Mocha
+   - Kopi Raisin
+   - Kopitiam
+
+2. **KOFIND** di Surabaya:
+   - Biji Kopi
+   - Bubuk Kopi Kofind
+   - Kopi Susu Kofind
+
+Namun, informasi tentang harga kopi tidak diberikan dalam konteks ini, jadi disarankan untuk mengunjungi atau menghubungi tempat-tempat tersebut secara langsung untuk mengetahui apakah menu kopi mereka berharga kurang dari Rp 20.000. Pastikan juga untuk menanyakan tentang sertifikasi halal dari produk kopi mereka.",0.0,0.8202422578533479,1.0,0.0,0.0
+Restoran mana di Surabaya yang merupakan binaan dari ITS?,"{'content': 'I&R beralamat di Jl. Imam Bonjol, Geluran, Kec. Taman, Kabupaten Sidoarjo, Jawa Timur 61257, Indonesia. Menu yang tersedia antara lain: I&R Nastar, I&R Kacang Telur'}
+---
+{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu...","Maaf, dari informasi yang telah diberikan tidak disebutkan restoran di Surabaya yang merupakan binaan dari ITS.",Restoran mana di Surabaya yang merupakan binaan dari ITS?,"Maaf, dari informasi yang telah diberikan tidak disebutkan restoran di Surabaya yang merupakan binaan dari ITS.","['I&R beralamat di Jl. Imam Bonjol, Geluran, Kec. Taman, Kabupaten Sidoarjo, Jawa Timur 61257, Indonesia. Menu yang tersedia antara lain: I&R Nastar, I&R Kacang Telur'
+ ""{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu...""]","Maaf, dari informasi yang telah diberikan tidak disebutkan restoran di Surabaya yang merupakan binaan dari ITS.",0.0,0.0,1.0,0.99999999995,1.0
+Adakah tempat makan di dekat Kebonsari yang menunya cocok untuk sarapan?,"{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...","Di sekitar Kebonsari, Anda bisa mencoba mengunjungi Dapur F2 di Jl. Kejawan Gebang No.7, Gebang Putih, Kec. Sukolilo, Surabaya. Mereka menawarkan beragam menu yang cocok untuk sarapan, seperti Kroket Kentang Goreng, Risoles Isi sayur dan Telur, dan Dadar Gulung.",Adakah tempat makan di dekat Kebonsari yang menunya cocok untuk sarapan?,"Di sekitar Kebonsari, Anda bisa mencoba mengunjungi Dapur F2 di Jl. Kejawan Gebang No.7, Gebang Putih, Kec. Sukolilo, Surabaya. Mereka menawarkan beragam menu yang cocok untuk sarapan, seperti Kroket Kentang Goreng, Risoles Isi sayur dan Telur, dan Dadar Gulung.","[""{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...""]","Di sekitar Kebonsari, Anda bisa mencoba mengunjungi Dapur F2 di Jl. Kejawan Gebang No.7, Gebang Putih, Kec. Sukolilo, Surabaya. Mereka menawarkan beragam menu yang cocok untuk sarapan, seperti Kroket Kentang Goreng, Risoles Isi sayur dan Telur, dan Dadar Gulung.",,0.8715189677238167,0.9999966457187573,0.9999999999,1.0
+"Antara KOFIND dan Mie Pedas Bu Rini, mana yang ratingnya lebih tinggi?","{'content': 'Kedai Redi To Mie beralamat di Ruko Puri Kencana, Jl. DR. Wahidin Kav. 4, Karang Sono, Kalirejo, Kec. Lawang, Kabupaten Malang, Jawa Timur 65216, Indonesia. Menu yang tersedia antara lain: Bakmi Goreng, Nasi Goreng'}
+---
+{'content': 'New...","Maaf, informasi mengenai rating KOFIND dan Mie Pedas Bu Rini tidak tersedia dalam konteks yang diberikan.","Antara KOFIND dan Mie Pedas Bu Rini, mana yang ratingnya lebih tinggi?","Maaf, informasi mengenai rating KOFIND dan Mie Pedas Bu Rini tidak tersedia dalam konteks yang diberikan.","['Kedai Redi To Mie beralamat di Ruko Puri Kencana, Jl. DR. Wahidin Kav. 4, Karang Sono, Kalirejo, Kec. Lawang, Kabupaten Malang, Jawa Timur 65216, Indonesia. Menu yang tersedia antara lain: Bakmi Goreng, Nasi Goreng'
+ ""{'content': 'New...""]","Maaf, informasi mengenai rating KOFIND dan Mie Pedas Bu Rini tidak tersedia dalam konteks yang diberikan.",,0.0,0.9999995353096582,0.0,1.0
+Saya ingin makan siang bersama keluarga. Rekomendasikan tempat yang nyaman dan halal di Surabaya Pusat.,"{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...","Untuk makan siang bersama keluarga di Surabaya yang nyaman dan menyajikan makanan halal, Anda bisa mengunjungi Warung Bu Zali. Lokasinya berada di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya, East Java 60131, Indonesia. Warung ini menawarkan berbagai menu masakan tradisional yang lezat seperti Sayur Sop, Sayur Asem, Tumis Kangkung, Perkedel Kentang, dan Udang Asam Manis. Tempat ini cocok untuk menikmati hidangan keluarga dalam suasana yang santai.",Saya ingin makan siang bersama keluarga. Rekomendasikan tempat yang nyaman dan halal di Surabaya Pusat.,"Untuk makan siang bersama keluarga di Surabaya yang nyaman dan menyajikan makanan halal, Anda bisa mengunjungi Warung Bu Zali. Lokasinya berada di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya, East Java 60131, Indonesia. Warung ini menawarkan berbagai menu masakan tradisional yang lezat seperti Sayur Sop, Sayur Asem, Tumis Kangkung, Perkedel Kentang, dan Udang Asam Manis. Tempat ini cocok untuk menikmati hidangan keluarga dalam suasana yang santai.","[""{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...""]","Untuk makan siang bersama keluarga di Surabaya yang nyaman dan menyajikan makanan halal, Anda bisa mengunjungi Warung Bu Zali. Lokasinya berada di PQV5+C3H, Pacar Keling, Tambaksari, Surabaya, East Java 60131, Indonesia. Warung ini menawarkan berbagai menu masakan tradisional yang lezat seperti Sayur Sop, Sayur Asem, Tumis Kangkung, Perkedel Kentang, dan Udang Asam Manis. Tempat ini cocok untuk menikmati hidangan keluarga dalam suasana yang santai.",0.0,0.9206284997545481,1.0,0.0,1.0
+Tempat ngopi yang suasananya tenang untuk kerja di mana ya?,"{'content': 'Dhepoor Mbak Amna beralamat di QP7W+XCW, Jl. Sidodadi IV, Simolawang, Kec. Simokerto, Surabaya, Jawa Timur 60145, Indonesia. Menu yang tersedia antara lain: Ubi Cubit Rasa Coklat, Ubi Cubit Rasa Matcha  ( Teh Hijau ), Ubi Cubit Rasa Tira...","Untuk suasana tenang dan menu kopi, Anda bisa mencoba KOFIND yang beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Mereka menawarkan berbagai jenis kopi, termasuk biji kopi, bubuk kopi Kofind, dan kopi susu Kofind.",Tempat ngopi yang suasananya tenang untuk kerja di mana ya?,"Untuk suasana tenang dan menu kopi, Anda bisa mencoba KOFIND yang beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Mereka menawarkan berbagai jenis kopi, termasuk biji kopi, bubuk kopi Kofind, dan kopi susu Kofind.","[""{'content': 'Dhepoor Mbak Amna beralamat di QP7W+XCW, Jl. Sidodadi IV, Simolawang, Kec. Simokerto, Surabaya, Jawa Timur 60145, Indonesia. Menu yang tersedia antara lain: Ubi Cubit Rasa Coklat, Ubi Cubit Rasa Matcha  ( Teh Hijau ), Ubi Cubit Rasa Tira...""]","Untuk suasana tenang dan menu kopi, Anda bisa mencoba KOFIND yang beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Mereka menawarkan berbagai jenis kopi, termasuk biji kopi, bubuk kopi Kofind, dan kopi susu Kofind.",0.0,0.8848586591192088,0.9999995124338235,0.0,1.0
+Berikan saya 3 pilihan restoran halal terbaik untuk makan malam.,"{'content': 'DUA PUTRA beralamat di 3JHJ+5J7, Jl. Simpang Kyai H. Yusuf, Tasikmadu, Kec. Lowokwaru, Kota Malang, Jawa Timur 65143, Indonesia. Menu yang tersedia antara lain: PUKIS, ROTI PISANG, KUE MARTABAK ISI MIE DAN BIHUN'}
+---
+{'content': 'Tabass...","Berikut adalah tiga pilihan restoran yang dapat menjadi pilihan untuk makan malam:
+
+1. **Dapur Rindu**
+   - Alamat: X/17 A, Jl. S. Supriadi, Sukun, Kec. Sukun, Kota Malang, Jawa Timur, Indonesia.
+   - Menu: Bali Telur, Urap-Urap, Sayur bening bayam, Capjay sayur, Sayur Sop, Sayur sambel goreng kentang, Bakmi, Sayur Mangut Lele, Lalapan Mujaer, Koloke gurami saus asam manis, Stik Kalsium Lele.
+
+2. **Dapur Mas AL**
+   - Alamat: Jl. Ir Rais Gg. 1 No.6, Tanjungrejo, Kec. Sukun, Kota Malang, Jawa Timur 65147, Indonesia.
+   - Menu: Sayur Kotokan, Sayur nila bumbu kuning, Sayur pecel, Sayur Asem, Pecel Lele, Garang Asem, Bakwan Jagung, Pepes Ikan Tongkol, Sambel Pindang Kemangi, Sambel Peta Ikan Teri.
+
+3. **Tabassam**
+   - Alamat: 3H5W+QVJ, Gg. 3, Tlogomas, Kec. Lowokwaru, Kota Malang, Jawa Timur 65144, Indonesia.
+   - Menu: Mie Ayam.
+
+Ketiga restoran ini menawarkan berbagai pilihan menu yang dapat dinikmati untuk makan malam.",Berikan saya 3 pilihan restoran halal terbaik untuk makan malam.,"Berikut adalah tiga pilihan restoran yang dapat menjadi pilihan untuk makan malam:
+
+1. **Dapur Rindu**
+   - Alamat: X/17 A, Jl. S. Supriadi, Sukun, Kec. Sukun, Kota Malang, Jawa Timur, Indonesia.
+   - Menu: Bali Telur, Urap-Urap, Sayur bening bayam, Capjay sayur, Sayur Sop, Sayur sambel goreng kentang, Bakmi, Sayur Mangut Lele, Lalapan Mujaer, Koloke gurami saus asam manis, Stik Kalsium Lele.
+
+2. **Dapur Mas AL**
+   - Alamat: Jl. Ir Rais Gg. 1 No.6, Tanjungrejo, Kec. Sukun, Kota Malang, Jawa Timur 65147, Indonesia.
+   - Menu: Sayur Kotokan, Sayur nila bumbu kuning, Sayur pecel, Sayur Asem, Pecel Lele, Garang Asem, Bakwan Jagung, Pepes Ikan Tongkol, Sambel Pindang Kemangi, Sambel Peta Ikan Teri.
+
+3. **Tabassam**
+   - Alamat: 3H5W+QVJ, Gg. 3, Tlogomas, Kec. Lowokwaru, Kota Malang, Jawa Timur 65144, Indonesia.
+   - Menu: Mie Ayam.
+
+Ketiga restoran ini menawarkan berbagai pilihan menu yang dapat dinikmati untuk makan malam.","['DUA PUTRA beralamat di 3JHJ+5J7, Jl. Simpang Kyai H. Yusuf, Tasikmadu, Kec. Lowokwaru, Kota Malang, Jawa Timur 65143, Indonesia. Menu yang tersedia antara lain: PUKIS, ROTI PISANG, KUE MARTABAK ISI MIE DAN BIHUN'
+ ""{'content': 'Tabass...""]","Berikut adalah tiga pilihan restoran yang dapat menjadi pilihan untuk makan malam:
+
+1. **Dapur Rindu**
+   - Alamat: X/17 A, Jl. S. Supriadi, Sukun, Kec. Sukun, Kota Malang, Jawa Timur, Indonesia.
+   - Menu: Bali Telur, Urap-Urap, Sayur bening bayam, Capjay sayur, Sayur Sop, Sayur sambel goreng kentang, Bakmi, Sayur Mangut Lele, Lalapan Mujaer, Koloke gurami saus asam manis, Stik Kalsium Lele.
+
+2. **Dapur Mas AL**
+   - Alamat: Jl. Ir Rais Gg. 1 No.6, Tanjungrejo, Kec. Sukun, Kota Malang, Jawa Timur 65147, Indonesia.
+   - Menu: Sayur Kotokan, Sayur nila bumbu kuning, Sayur pecel, Sayur Asem, Pecel Lele, Garang Asem, Bakwan Jagung, Pepes Ikan Tongkol, Sambel Pindang Kemangi, Sambel Peta Ikan Teri.
+
+3. **Tabassam**
+   - Alamat: 3H5W+QVJ, Gg. 3, Tlogomas, Kec. Lowokwaru, Kota Malang, Jawa Timur 65144, Indonesia.
+   - Menu: Mie Ayam.
+
+Ketiga restoran ini menawarkan berbagai pilihan menu yang dapat dinikmati untuk makan malam.",,0.8892657649021384,1.0,0.99999999995,0.5
+"Saya tidak terlalu suka makanan pedas, ada saran saya harus makan apa?","{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...","Jika Anda tidak terlalu suka makanan pedas, Anda bisa mencoba beberapa pilihan berikut dari menu yang tersedia di berbagai tempat:
+
+1. Dapur Bun Sya:
+   - Kue Kastangel
+   - Kue Coklat Kacang
+   - Sushi 
+
+2. Warung Bu Zali:
+   - Sayur Sop
+   - Sayur Asem
+   - Perkedel Kentang
+   - Dadar Jagung
+
+3. Dapur Mas AL:
+   - Sayur Kotokan
+   - Sayur Asem
+   - Bakwan Jagung
+   - Pepes Ikan Tongkol
+
+4. Dapur Rindu:
+   - Sayur bening bayam
+   - Sayur Sop
+   - Lalapan Mujaer
+
+Semua pilihan makanan ini cenderung tidak pedas dan dapat dinikmati oleh Anda yang menghindari rasa pedas.","Saya tidak terlalu suka makanan pedas, ada saran saya harus makan apa?","Jika Anda tidak terlalu suka makanan pedas, Anda bisa mencoba beberapa pilihan berikut dari menu yang tersedia di berbagai tempat:
+
+1. Dapur Bun Sya:
+   - Kue Kastangel
+   - Kue Coklat Kacang
+   - Sushi 
+
+2. Warung Bu Zali:
+   - Sayur Sop
+   - Sayur Asem
+   - Perkedel Kentang
+   - Dadar Jagung
+
+3. Dapur Mas AL:
+   - Sayur Kotokan
+   - Sayur Asem
+   - Bakwan Jagung
+   - Pepes Ikan Tongkol
+
+4. Dapur Rindu:
+   - Sayur bening bayam
+   - Sayur Sop
+   - Lalapan Mujaer
+
+Semua pilihan makanan ini cenderung tidak pedas dan dapat dinikmati oleh Anda yang menghindari rasa pedas.","[""{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...""]","Jika Anda tidak terlalu suka makanan pedas, Anda bisa mencoba beberapa pilihan berikut dari menu yang tersedia di berbagai tempat:
+
+1. Dapur Bun Sya:
+   - Kue Kastangel
+   - Kue Coklat Kacang
+   - Sushi 
+
+2. Warung Bu Zali:
+   - Sayur Sop
+   - Sayur Asem
+   - Perkedel Kentang
+   - Dadar Jagung
+
+3. Dapur Mas AL:
+   - Sayur Kotokan
+   - Sayur Asem
+   - Bakwan Jagung
+   - Pepes Ikan Tongkol
+
+4. Dapur Rindu:
+   - Sayur bening bayam
+   - Sayur Sop
+   - Lalapan Mujaer
+
+Semua pilihan makanan ini cenderung tidak pedas dan dapat dinikmati oleh Anda yang menghindari rasa pedas.",,0.906758366375163,0.6249995107230825,0.9999999999,1.0
+Jelaskan mengapa sebuah restoran bisa mendapatkan sertifikat Halal dari BPJPH.,"{'content': 'Penyetan Pak Pik beralamat di PQ56+7F6, Baratajaya, Gubeng, Surabaya, East Java 60284, Indonesia. Menu yang tersedia antara lain: Penyetan Mujahir, Penyetan Telur, Penyetan Tempe Tahu'}
+---
+{'content': 'Dapur Mas AL beralamat di Jl. Ir R...","Sebuah restoran bisa mendapatkan sertifikat Halal dari BPJPH (Badan Penyelenggara Jaminan Produk Halal) jika memenuhi beberapa persyaratan yang ditentukan oleh lembaga tersebut. Prosesnya biasanya melibatkan beberapa tahap, yaitu:
+
+1. **Pendaftaran:** Restoran harus mendaftarkan diri dan produk yang mereka tawarkan untuk memperoleh sertifikasi halal. Ini termasuk mengisi formulir dan menyediakan dokumen-dokumen yang diperlukan.
+
+2. **Audit Proses Produksi:** BPJPH akan melakukan audit menyeluruh terhadap bahan baku, proses pengolahan, dan peralatan yang digunakan di restoran. Proses ini harus memenuhi standar kebersihan dan tidak boleh ada kontaminasi dengan bahan non-halal.
+
+3. **Labeling dan Penyimpanan:** Cara penyimpanan dan pelabelan harus sesuai dengan pedoman halal. Setiap bahan harus jelas asal-usulnya dan dipisahkan dengan baik untuk menghindari kontaminasi silang.
+
+4. **Sumber Bahan Baku:** Semua bahan baku yang digunakan harus berasal dari sumber yang diakui halal dan telah terverifikasi.
+
+5. **Pengawasan dan Kepatuhan:** Restoran harus menunjukkan bahwa mereka memiliki sistem untuk menjaga kepatuhan terhadap prosedur halal, termasuk pelatihan staf dan pemilihan pemasok yang tepat.
+
+6. **Review dan Persetujuan:** Setelah audit dan verfikasi selesai, BPJPH akan meninjau hasilnya dan jika semuanya sesuai, mereka akan mengeluarkan sertifikat Halal.
+
+Proses ini memastikan bahwa semua aspek dari operasional restoran mengikuti prinsip-prinsip halal, menawarkan keamanan dan kenyamanan kepada konsumen Muslim yang ingin memastikan produk yang mereka konsumsi sesuai dengan syariat Islam.",Jelaskan mengapa sebuah restoran bisa mendapatkan sertifikat Halal dari BPJPH.,"Sebuah restoran bisa mendapatkan sertifikat Halal dari BPJPH (Badan Penyelenggara Jaminan Produk Halal) jika memenuhi beberapa persyaratan yang ditentukan oleh lembaga tersebut. Prosesnya biasanya melibatkan beberapa tahap, yaitu:
+
+1. **Pendaftaran:** Restoran harus mendaftarkan diri dan produk yang mereka tawarkan untuk memperoleh sertifikasi halal. Ini termasuk mengisi formulir dan menyediakan dokumen-dokumen yang diperlukan.
+
+2. **Audit Proses Produksi:** BPJPH akan melakukan audit menyeluruh terhadap bahan baku, proses pengolahan, dan peralatan yang digunakan di restoran. Proses ini harus memenuhi standar kebersihan dan tidak boleh ada kontaminasi dengan bahan non-halal.
+
+3. **Labeling dan Penyimpanan:** Cara penyimpanan dan pelabelan harus sesuai dengan pedoman halal. Setiap bahan harus jelas asal-usulnya dan dipisahkan dengan baik untuk menghindari kontaminasi silang.
+
+4. **Sumber Bahan Baku:** Semua bahan baku yang digunakan harus berasal dari sumber yang diakui halal dan telah terverifikasi.
+
+5. **Pengawasan dan Kepatuhan:** Restoran harus menunjukkan bahwa mereka memiliki sistem untuk menjaga kepatuhan terhadap prosedur halal, termasuk pelatihan staf dan pemilihan pemasok yang tepat.
+
+6. **Review dan Persetujuan:** Setelah audit dan verfikasi selesai, BPJPH akan meninjau hasilnya dan jika semuanya sesuai, mereka akan mengeluarkan sertifikat Halal.
+
+Proses ini memastikan bahwa semua aspek dari operasional restoran mengikuti prinsip-prinsip halal, menawarkan keamanan dan kenyamanan kepada konsumen Muslim yang ingin memastikan produk yang mereka konsumsi sesuai dengan syariat Islam.","['Penyetan Pak Pik beralamat di PQ56+7F6, Baratajaya, Gubeng, Surabaya, East Java 60284, Indonesia. Menu yang tersedia antara lain: Penyetan Mujahir, Penyetan Telur, Penyetan Tempe Tahu'
+ ""{'content': 'Dapur Mas AL beralamat di Jl. Ir R...""]","Sebuah restoran bisa mendapatkan sertifikat Halal dari BPJPH (Badan Penyelenggara Jaminan Produk Halal) jika memenuhi beberapa persyaratan yang ditentukan oleh lembaga tersebut. Prosesnya biasanya melibatkan beberapa tahap, yaitu:
+
+1. **Pendaftaran:** Restoran harus mendaftarkan diri dan produk yang mereka tawarkan untuk memperoleh sertifikasi halal. Ini termasuk mengisi formulir dan menyediakan dokumen-dokumen yang diperlukan.
+
+2. **Audit Proses Produksi:** BPJPH akan melakukan audit menyeluruh terhadap bahan baku, proses pengolahan, dan peralatan yang digunakan di restoran. Proses ini harus memenuhi standar kebersihan dan tidak boleh ada kontaminasi dengan bahan non-halal.
+
+3. **Labeling dan Penyimpanan:** Cara penyimpanan dan pelabelan harus sesuai dengan pedoman halal. Setiap bahan harus jelas asal-usulnya dan dipisahkan dengan baik untuk menghindari kontaminasi silang.
+
+4. **Sumber Bahan Baku:** Semua bahan baku yang digunakan harus berasal dari sumber yang diakui halal dan telah terverifikasi.
+
+5. **Pengawasan dan Kepatuhan:** Restoran harus menunjukkan bahwa mereka memiliki sistem untuk menjaga kepatuhan terhadap prosedur halal, termasuk pelatihan staf dan pemilihan pemasok yang tepat.
+
+6. **Review dan Persetujuan:** Setelah audit dan verfikasi selesai, BPJPH akan meninjau hasilnya dan jika semuanya sesuai, mereka akan mengeluarkan sertifikat Halal.
+
+Proses ini memastikan bahwa semua aspek dari operasional restoran mengikuti prinsip-prinsip halal, menawarkan keamanan dan kenyamanan kepada konsumen Muslim yang ingin memastikan produk yang mereka konsumsi sesuai dengan syariat Islam.",1.0,0.9650101644642017,0.8500000000000001,0.99999999995,1.0
+Menu apa yang paling direkomendasikan di restoran dengan ulasan terbanyak di Surabaya?,"{'content': 'Warung Cinta Rasa beralamat di Jl. Bratang Gede No.5, Ngagelrejo, Kec. Wonokromo, Surabaya, Jawa Timur 60245, Indonesia. Menu yang tersedia antara lain: Penyetan Lele, Penyetan Tahu Tempe, Penyetan Ikan Pe, Penyetan Telur'}
+---
+{'content...","Dalam konteks yang diberikan, tidak ada informasi spesifik mengenai ulasan atau rekomendasi berdasarkan jumlah ulasan di Surabaya. Namun, beberapa pilihan menu populer dari restoran yang disebutkan di Surabaya meliputi Nasi Goreng Udang dari Depot Murah Meriah dan Brengkesan Pindang dari Warung Bu Zali.",Menu apa yang paling direkomendasikan di restoran dengan ulasan terbanyak di Surabaya?,"Dalam konteks yang diberikan, tidak ada informasi spesifik mengenai ulasan atau rekomendasi berdasarkan jumlah ulasan di Surabaya. Namun, beberapa pilihan menu populer dari restoran yang disebutkan di Surabaya meliputi Nasi Goreng Udang dari Depot Murah Meriah dan Brengkesan Pindang dari Warung Bu Zali.","['Warung Cinta Rasa beralamat di Jl. Bratang Gede No.5, Ngagelrejo, Kec. Wonokromo, Surabaya, Jawa Timur 60245, Indonesia. Menu yang tersedia antara lain: Penyetan Lele, Penyetan Tahu Tempe, Penyetan Ikan Pe, Penyetan Telur'
+ ""{'content...""]","Dalam konteks yang diberikan, tidak ada informasi spesifik mengenai ulasan atau rekomendasi berdasarkan jumlah ulasan di Surabaya. Namun, beberapa pilihan menu populer dari restoran yang disebutkan di Surabaya meliputi Nasi Goreng Udang dari Depot Murah Meriah dan Brengkesan Pindang dari Warung Bu Zali.",0.0,0.0,0.9999997138679003,0.9999999999,1.0
+Apakah ada restoran yang menjual sate babi?,"{'content': 'dapur mommy beralamat di Jl. Raya Babatan Pratama No.S/ 31 B, Babatan, Kec. Wiyung, Surabaya, Jawa Timur 60227, Indonesia. Menu yang tersedia antara lain: Risol mayo, Salad buah'}
+---
+{'content': 'Resep Bapak beralamat di Jl. Melati III ...","Berdasarkan informasi yang tersedia, tidak ada restoran yang tercantum dalam konteks yang menjual sate babi.",Apakah ada restoran yang menjual sate babi?,"Berdasarkan informasi yang tersedia, tidak ada restoran yang tercantum dalam konteks yang menjual sate babi.","['dapur mommy beralamat di Jl. Raya Babatan Pratama No.S/ 31 B, Babatan, Kec. Wiyung, Surabaya, Jawa Timur 60227, Indonesia. Menu yang tersedia antara lain: Risol mayo, Salad buah'
+ ""{'content': 'Resep Bapak beralamat di Jl. Melati III ...""]","Berdasarkan informasi yang tersedia, tidak ada restoran yang tercantum dalam konteks yang menjual sate babi.",,0.0,1.0,0.9999999999,1.0
+Rekomendasi restoran halal di Bandung.,"{'content': 'Dapur Rindu beralamat di X/17 A, Jl. S. Supriadi, Sukun, Kec. Sukun, Kota Malang, Jawa Timur, Indonesia. Menu yang tersedia antara lain: Bali Telur, Urap-Urap, Sayur bening bayam, Capjay sayur, Sayur Sop, Sayur sambel goreng kentang, Bak...","Berdasarkan informasi yang diberikan, tidak ada detail tentang restoran halal di Bandung. Namun, Anda dapat mencoba mencari restoran dengan label halal atau meminta rekomendasi dari penduduk setempat di Bandung untuk menemukan opsi yang sesuai.",Rekomendasi restoran halal di Bandung.,"Berdasarkan informasi yang diberikan, tidak ada detail tentang restoran halal di Bandung. Namun, Anda dapat mencoba mencari restoran dengan label halal atau meminta rekomendasi dari penduduk setempat di Bandung untuk menemukan opsi yang sesuai.","[""{'content': 'Dapur Rindu beralamat di X/17 A, Jl. S. Supriadi, Sukun, Kec. Sukun, Kota Malang, Jawa Timur, Indonesia. Menu yang tersedia antara lain: Bali Telur, Urap-Urap, Sayur bening bayam, Capjay sayur, Sayur Sop, Sayur sambel goreng kentang, Bak...""]","Berdasarkan informasi yang diberikan, tidak ada detail tentang restoran halal di Bandung. Namun, Anda dapat mencoba mencari restoran dengan label halal atau meminta rekomendasi dari penduduk setempat di Bandung untuk menemukan opsi yang sesuai.",,0.0,1.0,0.9999999999,1.0
+Saya mau makan.,"{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...","Apakah Anda ingin mencoba restoran tertentu? Berikut adalah beberapa opsi:
+
+1. **Dapur Bun Sya** di Surabaya menawarkan Kue Kastangel, Kue Coklat Kacang, dan Sushi.
+2. **Dapur Mas AL** di Kota Malang menyediakan Sayur Kotokan, Pecel Lele, Garang Asem, dan lainnya.
+3. **Dapur Umi** di Kabupaten Malang menyajikan Kue Sumpia Rebon, Kue Stik Akar Kelapa, dan Jelly Susu Gula Aren.
+4. **YEN'S KITCHEN** di Kota Malang memiliki berbagai pilihan nasi bakar dan minuman jus.
+5. **Dapur Rindu** di Kota Malang menawarkan Bali Telur, Capjay Sayur, dan Koloke Gurami saus asam manis.
+
+Silakan pilih sesuai selera Anda!",Saya mau makan.,"Apakah Anda ingin mencoba restoran tertentu? Berikut adalah beberapa opsi:
+
+1. **Dapur Bun Sya** di Surabaya menawarkan Kue Kastangel, Kue Coklat Kacang, dan Sushi.
+2. **Dapur Mas AL** di Kota Malang menyediakan Sayur Kotokan, Pecel Lele, Garang Asem, dan lainnya.
+3. **Dapur Umi** di Kabupaten Malang menyajikan Kue Sumpia Rebon, Kue Stik Akar Kelapa, dan Jelly Susu Gula Aren.
+4. **YEN'S KITCHEN** di Kota Malang memiliki berbagai pilihan nasi bakar dan minuman jus.
+5. **Dapur Rindu** di Kota Malang menawarkan Bali Telur, Capjay Sayur, dan Koloke Gurami saus asam manis.
+
+Silakan pilih sesuai selera Anda!","[""{'content': 'Dapur Bun Sya beralamat di perum. sinar amerta medayu selatan blok D no 20, jl. tambak medayu selatan, Genting Kalianak, Asemrowo, Surabaya, East Java 60182, Indonesia. Menu yang tersedia antara lain: Kue Kastangel, Kue Coklat Kacang, Su...""]","Apakah Anda ingin mencoba restoran tertentu? Berikut adalah beberapa opsi:
+
+1. **Dapur Bun Sya** di Surabaya menawarkan Kue Kastangel, Kue Coklat Kacang, dan Sushi.
+2. **Dapur Mas AL** di Kota Malang menyediakan Sayur Kotokan, Pecel Lele, Garang Asem, dan lainnya.
+3. **Dapur Umi** di Kabupaten Malang menyajikan Kue Sumpia Rebon, Kue Stik Akar Kelapa, dan Jelly Susu Gula Aren.
+4. **YEN'S KITCHEN** di Kota Malang memiliki berbagai pilihan nasi bakar dan minuman jus.
+5. **Dapur Rindu** di Kota Malang menawarkan Bali Telur, Capjay Sayur, dan Koloke Gurami saus asam manis.
+
+Silakan pilih sesuai selera Anda!",0.0,0.0,0.75,0.9999999999,0.0
+Restoran paling murah.,"{'content': 'Depot Murah Meriah beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya, Jawa Timur 60172, Indonesia. Menu yang tersedia antara lain: Nasi Goreng Udang, Nasi Goreng Kepiting, Nasi Goreng Ikan Asin, Bakmie Goreng Udang,...","Untuk menilai restoran paling murah, kita butuh informasi lebih dalam tentang harga menu di setiap restoran yang disebutkan. Namun, dari konteks yang diberikan, tidak ada data harga spesifik sehingga sulit untuk menentukan restoran yang paling murah secara definitif. Anda bisa mengunjungi masing-masing restoran untuk mendapatkan informasi harga, atau mencari ulasan online yang mungkin menyebutkan soal harga untuk mendapatkan perkiraan terbaik.",Restoran paling murah.,"Untuk menilai restoran paling murah, kita butuh informasi lebih dalam tentang harga menu di setiap restoran yang disebutkan. Namun, dari konteks yang diberikan, tidak ada data harga spesifik sehingga sulit untuk menentukan restoran yang paling murah secara definitif. Anda bisa mengunjungi masing-masing restoran untuk mendapatkan informasi harga, atau mencari ulasan online yang mungkin menyebutkan soal harga untuk mendapatkan perkiraan terbaik.","[""{'content': 'Depot Murah Meriah beralamat di Jl. Pandegiling No.360, Wonorejo, Kec. Tegalsari, Surabaya, Jawa Timur 60172, Indonesia. Menu yang tersedia antara lain: Nasi Goreng Udang, Nasi Goreng Kepiting, Nasi Goreng Ikan Asin, Bakmie Goreng Udang,...""]","Untuk menilai restoran paling murah, kita butuh informasi lebih dalam tentang harga menu di setiap restoran yang disebutkan. Namun, dari konteks yang diberikan, tidak ada data harga spesifik sehingga sulit untuk menentukan restoran yang paling murah secara definitif. Anda bisa mengunjungi masing-masing restoran untuk mendapatkan informasi harga, atau mencari ulasan online yang mungkin menyebutkan soal harga untuk mendapatkan perkiraan terbaik.",1.0,0.0,0.9999951521920754,0.0,1.0
+Cari restoran yang tidak punya area parkir.,"{'content': 'Dapoer Mekar beralamat di Jl. Simpang Sulfat Utara No.9, Pandanwangi, Kec. Blimbing, Kota Malang, Jawa Timur 65126, Indonesia. Menu yang tersedia antara lain: Nasi Kotak'}
+---
+{'content': 'Nasi Goreng Jakarta Mas Barep beralamat di XM74+...","Maaf, informasi tentang ketersediaan area parkir tidak disediakan dalam konteks yang diberikan.",Cari restoran yang tidak punya area parkir.,"Maaf, informasi tentang ketersediaan area parkir tidak disediakan dalam konteks yang diberikan.","['Dapoer Mekar beralamat di Jl. Simpang Sulfat Utara No.9, Pandanwangi, Kec. Blimbing, Kota Malang, Jawa Timur 65126, Indonesia. Menu yang tersedia antara lain: Nasi Kotak'
+ ""{'content': 'Nasi Goreng Jakarta Mas Barep beralamat di XM74+...""]","Maaf, informasi tentang ketersediaan area parkir tidak disediakan dalam konteks yang diberikan.",,0.0,0.9999997490029491,0.9999999999,1.0
+Mengapa kamu merekomendasikan Mie Pedas Bu Rini?,"{'content': 'Kedai Redi To Mie beralamat di Ruko Puri Kencana, Jl. DR. Wahidin Kav. 4, Karang Sono, Kalirejo, Kec. Lawang, Kabupaten Malang, Jawa Timur 65216, Indonesia. Menu yang tersedia antara lain: Bakmi Goreng, Nasi Goreng'}
+---
+{'content': ""RIN...","Saya tidak memiliki informasi khusus mengenai Mie Pedas Bu Rini berdasarkan konteks yang tersedia. Jika Anda mencari tempat yang menyediakan mie, beberapa opsi yang dapat dipertimbangkan dari konteks ini adalah Kedai Redi To Mie di Kabupaten Malang yang menawarkan Bakmi Goreng, atau Mie Bakar Gabut 99 yang menawarkan Kue Mie Bakar.",Mengapa kamu merekomendasikan Mie Pedas Bu Rini?,"Saya tidak memiliki informasi khusus mengenai Mie Pedas Bu Rini berdasarkan konteks yang tersedia. Jika Anda mencari tempat yang menyediakan mie, beberapa opsi yang dapat dipertimbangkan dari konteks ini adalah Kedai Redi To Mie di Kabupaten Malang yang menawarkan Bakmi Goreng, atau Mie Bakar Gabut 99 yang menawarkan Kue Mie Bakar.","['Kedai Redi To Mie beralamat di Ruko Puri Kencana, Jl. DR. Wahidin Kav. 4, Karang Sono, Kalirejo, Kec. Lawang, Kabupaten Malang, Jawa Timur 65216, Indonesia. Menu yang tersedia antara lain: Bakmi Goreng, Nasi Goreng'
+ '{\'content\': ""RIN...']","Saya tidak memiliki informasi khusus mengenai Mie Pedas Bu Rini berdasarkan konteks yang tersedia. Jika Anda mencari tempat yang menyediakan mie, beberapa opsi yang dapat dipertimbangkan dari konteks ini adalah Kedai Redi To Mie di Kabupaten Malang yang menawarkan Bakmi Goreng, atau Mie Bakar Gabut 99 yang menawarkan Kue Mie Bakar.",1.0,0.0,,0.0,1.0
+Berdasarkan data apa kamu menyatakan KOFIND memiliki rating 4.9?,"{'content': 'KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'}
+---
+{'content': 'DAPOER_RANKU beralamat ...","Berdasarkan konteks yang diberikan, tidak ada informasi mengenai rating untuk KOFIND. Informasi yang tersedia hanya mencakup alamat dan menu yang ditawarkan.",Berdasarkan data apa kamu menyatakan KOFIND memiliki rating 4.9?,"Berdasarkan konteks yang diberikan, tidak ada informasi mengenai rating untuk KOFIND. Informasi yang tersedia hanya mencakup alamat dan menu yang ditawarkan.","['KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'
+ ""{'content': 'DAPOER_RANKU beralamat ...""]","Berdasarkan konteks yang diberikan, tidak ada informasi mengenai rating untuk KOFIND. Informasi yang tersedia hanya mencakup alamat dan menu yang ditawarkan.",0.0,0.0,1.0,0.0,0.0
+Apa yang membuat menu di sebuah restoran dianggap halal?,"{'content': ""YEN'S KITCHEN beralamat di Jl. Kebalen Wetan No.1A, Kotalama, Kec. Kedungkandang, Kota Malang, Jawa Timur 65136, Indonesia. Menu yang tersedia antara lain: NASI BAKAR CUMI, NASI BAKAR TONGKOL, NASI BAKAR TERI, MAKANAN KENTANG GORENG, MAK...","Apa yang membuat menu di sebuah restoran dianggap halal adalah ketika makanan dan minuman yang disajikan memenuhi persyaratan diet Islam, yang mengharuskan bahan-bahan tidak mengandung unsur haram (seperti babi dan alkohol) dan bahwa makanan disiapkan dan dimasak menurut peraturan Islam, termasuk penyembelihan hewan dengan cara yang benar dan bersih sesuai dengan hukum syariah. Selain itu, restoran tersebut juga harus memastikan bahwa alat masak dan peralatan makan digunakan hanya untuk bahan halal.",Apa yang membuat menu di sebuah restoran dianggap halal?,"Apa yang membuat menu di sebuah restoran dianggap halal adalah ketika makanan dan minuman yang disajikan memenuhi persyaratan diet Islam, yang mengharuskan bahan-bahan tidak mengandung unsur haram (seperti babi dan alkohol) dan bahwa makanan disiapkan dan dimasak menurut peraturan Islam, termasuk penyembelihan hewan dengan cara yang benar dan bersih sesuai dengan hukum syariah. Selain itu, restoran tersebut juga harus memastikan bahwa alat masak dan peralatan makan digunakan hanya untuk bahan halal.","['{\'content\': ""YEN\'S KITCHEN beralamat di Jl. Kebalen Wetan No.1A, Kotalama, Kec. Kedungkandang, Kota Malang, Jawa Timur 65136, Indonesia. Menu yang tersedia antara lain: NASI BAKAR CUMI, NASI BAKAR TONGKOL, NASI BAKAR TERI, MAKANAN KENTANG GORENG, MAK...']","Apa yang membuat menu di sebuah restoran dianggap halal adalah ketika makanan dan minuman yang disajikan memenuhi persyaratan diet Islam, yang mengharuskan bahan-bahan tidak mengandung unsur haram (seperti babi dan alkohol) dan bahwa makanan disiapkan dan dimasak menurut peraturan Islam, termasuk penyembelihan hewan dengan cara yang benar dan bersih sesuai dengan hukum syariah. Selain itu, restoran tersebut juga harus memastikan bahwa alat masak dan peralatan makan digunakan hanya untuk bahan halal.",1.0,1.0,1.0,0.0,1.0
+Berikan saya rekomendasi dan jelaskan detail sertifikat halalnya.,"{'content': 'Instan Jastemuku beralamat di Jl. Letjend S. Parman No.112, Purwantoro, Kec. Blimbing, Kota Malang, Jawa Timur 65126, Indonesia. Menu yang tersedia antara lain: Jamu Instan, Telor Asin'}
+---
+{'content': 'ALKHALIFI beralamat di Jl. Jetis ...","Dari konteks yang diberikan, bisnis yang berfokus pada makanan dan minuman saja adalah sebagai berikut:
+
+1. **Instan Jastemuku**: Menjual Jamu Instan dan Telor Asin. Berlokasi di Jl. Letjend S. Parman No.112, Purwantoro, Kec. Blimbing, Kota Malang, Jawa Timur.
+
+2. **ALKHALIFI**: Menyediakan Cake & Bakery Alkhalifi. Beralamat di Jl. Jetis Wetan II No.32, Margorejo, Kec. Wonocolo, Surabaya, Jawa Timur.
+
+3. **Bu Mislin**: Menyediakan Rempeyek. Berlokasi di 3HMQ+8PQ, Jl. Raya Jetis, Jetis, Mulyoagung, Kec. Dau, Kabupaten Malang, Jawa Timur.
+
+4. **Susu Pluss Kurma Rahlil**: Menjual Susu Pluss Kurma, Jahe Bubuk Rahlil, Kunyit Bubuk, Kunci Sirih Bubuk Rahlil, dan Rengginang Pelangi. Beralamat di Perum Bumi Asri blok A1D 9 Banjararum, Tanjung, Banjararum, Singosari, Malang Regency, Jawa Timur.
+
+5. **I&R**: Menyediakan I&R Nastar dan I&R Kacang Telur. Berlokasi di Jl. Imam Bonjol, Geluran, Kec. Taman, Kabupaten Sidoarjo, Jawa Timur.
+
+Sayangnya, tidak ada informasi dalam konteks ini mengenai status halal dari produk-produk yang ditawarkan oleh kelima bisnis tersebut. Anda disarankan untuk menghubungi masing-masing bisnis untuk memperoleh informasi lebih lanjut tentang sertifikasi halal produk mereka. Biasanya, sertifikat halal diterbitkan oleh lembaga berwenang di Indonesia seperti Majelis Ulama Indonesia (MUI), yang memastikan bahwa produk tersebut sesuai dengan syariat Islam.",Berikan saya rekomendasi dan jelaskan detail sertifikat halalnya.,"Dari konteks yang diberikan, bisnis yang berfokus pada makanan dan minuman saja adalah sebagai berikut:
+
+1. **Instan Jastemuku**: Menjual Jamu Instan dan Telor Asin. Berlokasi di Jl. Letjend S. Parman No.112, Purwantoro, Kec. Blimbing, Kota Malang, Jawa Timur.
+
+2. **ALKHALIFI**: Menyediakan Cake & Bakery Alkhalifi. Beralamat di Jl. Jetis Wetan II No.32, Margorejo, Kec. Wonocolo, Surabaya, Jawa Timur.
+
+3. **Bu Mislin**: Menyediakan Rempeyek. Berlokasi di 3HMQ+8PQ, Jl. Raya Jetis, Jetis, Mulyoagung, Kec. Dau, Kabupaten Malang, Jawa Timur.
+
+4. **Susu Pluss Kurma Rahlil**: Menjual Susu Pluss Kurma, Jahe Bubuk Rahlil, Kunyit Bubuk, Kunci Sirih Bubuk Rahlil, dan Rengginang Pelangi. Beralamat di Perum Bumi Asri blok A1D 9 Banjararum, Tanjung, Banjararum, Singosari, Malang Regency, Jawa Timur.
+
+5. **I&R**: Menyediakan I&R Nastar dan I&R Kacang Telur. Berlokasi di Jl. Imam Bonjol, Geluran, Kec. Taman, Kabupaten Sidoarjo, Jawa Timur.
+
+Sayangnya, tidak ada informasi dalam konteks ini mengenai status halal dari produk-produk yang ditawarkan oleh kelima bisnis tersebut. Anda disarankan untuk menghubungi masing-masing bisnis untuk memperoleh informasi lebih lanjut tentang sertifikasi halal produk mereka. Biasanya, sertifikat halal diterbitkan oleh lembaga berwenang di Indonesia seperti Majelis Ulama Indonesia (MUI), yang memastikan bahwa produk tersebut sesuai dengan syariat Islam.","['Instan Jastemuku beralamat di Jl. Letjend S. Parman No.112, Purwantoro, Kec. Blimbing, Kota Malang, Jawa Timur 65126, Indonesia. Menu yang tersedia antara lain: Jamu Instan, Telor Asin'
+ ""{'content': 'ALKHALIFI beralamat di Jl. Jetis ...""]","Dari konteks yang diberikan, bisnis yang berfokus pada makanan dan minuman saja adalah sebagai berikut:
+
+1. **Instan Jastemuku**: Menjual Jamu Instan dan Telor Asin. Berlokasi di Jl. Letjend S. Parman No.112, Purwantoro, Kec. Blimbing, Kota Malang, Jawa Timur.
+
+2. **ALKHALIFI**: Menyediakan Cake & Bakery Alkhalifi. Beralamat di Jl. Jetis Wetan II No.32, Margorejo, Kec. Wonocolo, Surabaya, Jawa Timur.
+
+3. **Bu Mislin**: Menyediakan Rempeyek. Berlokasi di 3HMQ+8PQ, Jl. Raya Jetis, Jetis, Mulyoagung, Kec. Dau, Kabupaten Malang, Jawa Timur.
+
+4. **Susu Pluss Kurma Rahlil**: Menjual Susu Pluss Kurma, Jahe Bubuk Rahlil, Kunyit Bubuk, Kunci Sirih Bubuk Rahlil, dan Rengginang Pelangi. Beralamat di Perum Bumi Asri blok A1D 9 Banjararum, Tanjung, Banjararum, Singosari, Malang Regency, Jawa Timur.
+
+5. **I&R**: Menyediakan I&R Nastar dan I&R Kacang Telur. Berlokasi di Jl. Imam Bonjol, Geluran, Kec. Taman, Kabupaten Sidoarjo, Jawa Timur.
+
+Sayangnya, tidak ada informasi dalam konteks ini mengenai status halal dari produk-produk yang ditawarkan oleh kelima bisnis tersebut. Anda disarankan untuk menghubungi masing-masing bisnis untuk memperoleh informasi lebih lanjut tentang sertifikasi halal produk mereka. Biasanya, sertifikat halal diterbitkan oleh lembaga berwenang di Indonesia seperti Majelis Ulama Indonesia (MUI), yang memastikan bahwa produk tersebut sesuai dengan syariat Islam.",1.0,0.0,0.24999861197701556,0.0,1.0
+"Restoran A ratingnya 4.8 dari 50 review, Restoran B ratingnya 4.6 dari 500 review. Mana yang lebih baik?","{'content': 'CAFE IMUT beralamat di Gg. 4 Pasar No.85, Klojen, Kec. Klojen, Kota Malang, Jawa Timur 65111, Indonesia. Menu yang tersedia antara lain: SEBLAK, ROTI BAKAR, BURGER MINI, SUSHI, SINOM, POP ICE, ES NUTRISARI , TELA TELA'}
+---
+{'content': '...","Untuk menentukan restoran mana yang lebih baik berdasarkan rating dan jumlah review, kita harus mempertimbangkan beberapa hal. Walaupun Restoran A memiliki rating yang lebih tinggi yaitu 4.8 berbanding Restoran B yang memiliki rating 4.6, jumlah review yang lebih besar pada Restoran B (500 review) memberikan sampel yang lebih luas dan mungkin lebih representatif terhadap kualitas layanan dan makanan dibandingkan dengan Restoran A yang hanya memiliki 50 review. Oleh karena itu, Restoran B mungkin dapat dianggap lebih baik atau lebih andal dari perspektif statistik ini, meskipun rating rata-ratanya sedikit lebih rendah. Namun, preferensi pribadi dan konteks lain juga penting untuk dipertimbangkan saat memilih restoran.","Restoran A ratingnya 4.8 dari 50 review, Restoran B ratingnya 4.6 dari 500 review. Mana yang lebih baik?","Untuk menentukan restoran mana yang lebih baik berdasarkan rating dan jumlah review, kita harus mempertimbangkan beberapa hal. Walaupun Restoran A memiliki rating yang lebih tinggi yaitu 4.8 berbanding Restoran B yang memiliki rating 4.6, jumlah review yang lebih besar pada Restoran B (500 review) memberikan sampel yang lebih luas dan mungkin lebih representatif terhadap kualitas layanan dan makanan dibandingkan dengan Restoran A yang hanya memiliki 50 review. Oleh karena itu, Restoran B mungkin dapat dianggap lebih baik atau lebih andal dari perspektif statistik ini, meskipun rating rata-ratanya sedikit lebih rendah. Namun, preferensi pribadi dan konteks lain juga penting untuk dipertimbangkan saat memilih restoran.","['CAFE IMUT beralamat di Gg. 4 Pasar No.85, Klojen, Kec. Klojen, Kota Malang, Jawa Timur 65111, Indonesia. Menu yang tersedia antara lain: SEBLAK, ROTI BAKAR, BURGER MINI, SUSHI, SINOM, POP ICE, ES NUTRISARI , TELA TELA'
+ ""{'content': '...""]","Untuk menentukan restoran mana yang lebih baik berdasarkan rating dan jumlah review, kita harus mempertimbangkan beberapa hal. Walaupun Restoran A memiliki rating yang lebih tinggi yaitu 4.8 berbanding Restoran B yang memiliki rating 4.6, jumlah review yang lebih besar pada Restoran B (500 review) memberikan sampel yang lebih luas dan mungkin lebih representatif terhadap kualitas layanan dan makanan dibandingkan dengan Restoran A yang hanya memiliki 50 review. Oleh karena itu, Restoran B mungkin dapat dianggap lebih baik atau lebih andal dari perspektif statistik ini, meskipun rating rata-ratanya sedikit lebih rendah. Namun, preferensi pribadi dan konteks lain juga penting untuk dipertimbangkan saat memilih restoran.",,0.903960247734565,0.9999993522356846,0.99999999995,0.75
+Saya lihat KOFIND ada di daftar. Ceritakan lebih detail tentang restoran itu.,"{'content': 'KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'}
+---
+{'content': 'Dapur Bun Sya beralamat...","KOFIND adalah sebuah restoran yang beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kecamatan Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Restoran ini menawarkan menu yang terdiri dari berbagai jenis kopi, termasuk Biji Kopi, Bubuk Kopi Kofind, dan Kopi Susu Kofind. KOFIND tampaknya menonjolkan keahlian mereka dalam penyajian kopi dengan variasi produk yang bisa dinikmati oleh para pecinta kopi.",Saya lihat KOFIND ada di daftar. Ceritakan lebih detail tentang restoran itu.,"KOFIND adalah sebuah restoran yang beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kecamatan Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Restoran ini menawarkan menu yang terdiri dari berbagai jenis kopi, termasuk Biji Kopi, Bubuk Kopi Kofind, dan Kopi Susu Kofind. KOFIND tampaknya menonjolkan keahlian mereka dalam penyajian kopi dengan variasi produk yang bisa dinikmati oleh para pecinta kopi.","['KOFIND beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kec. Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Menu yang tersedia antara lain: Biji Kopi , Bubuk Kopi Kofind, Kopi Susu Kofind'
+ ""{'content': 'Dapur Bun Sya beralamat...""]","KOFIND adalah sebuah restoran yang beralamat di Jl. Kebonsari Tengah No.103, Kebonsari, Kecamatan Jambangan, Surabaya, Jawa Timur 60233, Indonesia. Restoran ini menawarkan menu yang terdiri dari berbagai jenis kopi, termasuk Biji Kopi, Bubuk Kopi Kofind, dan Kopi Susu Kofind. KOFIND tampaknya menonjolkan keahlian mereka dalam penyajian kopi dengan variasi produk yang bisa dinikmati oleh para pecinta kopi.",0.5,0.8571579314271137,0.9999996662315882,0.99999999995,0.6666666666666666

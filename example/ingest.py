@@ -7,11 +7,18 @@ from neo4j_graphrag.generation.prompts import ERExtractionTemplate
 from dotenv import load_dotenv
 import os, time, asyncio, glob, csv
 
+
+load_dotenv()
+NEO4J_URI = os.getenv("NEO4J_URI")
+NEO4J_USER = os.getenv("NEO4J_USERNAME")
+NEO4J_PASSWORD = os.getenv("NEO4J_PASSWORD")
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+
 driver = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, NEO4J_PASSWORD))
 
-llm = OpenAILLM(model_name="gpt-4o", api_key=openai_api_key)
+llm = OpenAILLM(model_name="gpt-4o", api_key=OPENAI_API_KEY)
 dimensions = 1536
-embedder = OpenAIEmbeddings(api_key=openai_api_key)
+embedder = OpenAIEmbeddings(api_key=OPENAI_API_KEY)
 
 entities = [
     {"label": "Executive", "properties": [{"name": "name", "type": "STRING"}]},

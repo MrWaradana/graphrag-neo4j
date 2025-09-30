@@ -1,0 +1,6 @@
+Metric,Average Score
+Context Precision,0.6166666666166666
+Context Recall,0.8638888888888889
+Faithfulness,0.575
+Answer Relevancy,0.42045727188514465
+Answer Correctness,0.9474133215525209
